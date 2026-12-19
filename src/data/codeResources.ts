@@ -7,6 +7,12 @@ export type CodeResource = {
 };
 
 export const codeResources: Readonly<Record<string, CodeResource>> = {
+  "1059": {
+    title: "4 Free AI Agent Skills Kit",
+    description: "Explore a workflow for social content, natural-sounding copy, motion graphics, and audio review with HyperFrames, Earshot, Humanizer Pro, and social media skills.",
+    file: "/resources/four-free-ai-agent-skills-kit.pdf",
+    format: ".pdf",
+  },
   "1058": {
     title: "ChatGPT Blog Automation & Humanizer Workflow",
     description: "Step-by-step system to automate 2–3 humanized 2,000–2,500 word blogs per week with Humanizer Pro, featured images, and scoped GitHub .env publishing.",
